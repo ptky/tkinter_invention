@@ -1,4 +1,5 @@
 from tkinter import *
+# ez nagyon tuff
 
 ablak = Tk()
 ablak.title("i'm an inventor")
